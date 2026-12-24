@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="184" viewBox="0 0 360 184" role="img" aria-label="Tech stack">
+  <style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif} .label{font-size:14px;fill:#fff0de} .group{font-size:14px;font-weight:650;fill:#ffb474}</style>
+  <g transform="translate(0 0)">
+    <rect width="360" height="56" rx="10" fill="#211932"/>
+    <path transform="translate(14 10) scale(.875)" fill="#ff8793" fill-rule="evenodd" d="M2 0h2v3H2zM7 0h2v3H7zM0 5h12v1h4v6h-4v2h-2v2H2v-2H0zM12 8v2h2V8z"/>
+    <text class="group" x="36" y="22">Backend</text>
+    <text class="label" x="14" y="43">Java <tspan fill="#ff8793">·</tspan> Kotlin <tspan fill="#ff8793">·</tspan> Spring Boot <tspan fill="#ff8793">·</tspan> FastAPI</text>
+  </g>
+  <g transform="translate(0 64)">
+    <rect width="360" height="56" rx="10" fill="#211932"/>
+    <path transform="translate(14 10) scale(.875)" fill="#ff8793" fill-rule="evenodd" d="M2 0h12v2h2v3H0V2h2zM0 7h16v3H0zM0 12h16v2h-2v2H2v-2H0z"/>
+    <text class="group" x="36" y="22">Data</text>
+    <text class="label" x="14" y="43">PostgreSQL <tspan fill="#ff8793">·</tspan> MySQL <tspan fill="#ff8793">·</tspan> Redis</text>
+  </g>
+  <g transform="translate(0 128)">
+    <rect width="360" height="56" rx="10" fill="#211932"/>
+    <path transform="translate(14 10) scale(.875)" fill="#ff8793" fill-rule="evenodd" d="M6 1h6v2h2v4h2v6h-2v2H2v-2H0V7h2V5h4zM6 7H4v2H2v2h2v2h8v-2h2V9h-2V5h-2V3H8v4z"/>
+    <text class="group" x="36" y="22">Web &amp; Infra</text>
+    <text class="label" x="14" y="43">React <tspan fill="#ff8793">·</tspan> Docker <tspan fill="#ff8793">·</tspan> Nginx</text>
+  </g>
+</svg>
