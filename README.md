@@ -1,16 +1,37 @@
-![Uguls · Backend Development · Java, Spring Boot, MySQL](./banner.svg)
+<div align="center">
 
-### 안녕하세요, Uguls입니다.
+<img width="100%" alt="Welcome to Uguls' GitHub" src="https://capsule-render.vercel.app/api?type=rect&color=0:101820,100:184F49&height=200&section=header&text=Uguls'%20GitHub&fontColor=FFFFFF&fontSize=64&animation=twinkling&desc=Welcome&descAlignY=78&descSize=20" />
 
-Java와 Spring Boot로 백엔드 개발을 공부하고 있어요.  
-회원가입부터 로그인, 권한 확인까지 요청이 처리되는 과정을 직접 구현하고, API 사용 예시를 문서로 남깁니다.
+<br><br>
 
-### Selected projects
+<img width="54%" alt="Uguls' GitHub stats" src="https://github-readme-stats-steel-xi.vercel.app/api?username=Uguls&show_icons=true&theme=dark&rank_icon=github" />
+<img width="37%" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Uguls&theme=dark&layout=donut&disable_animations=true&hide=css,html" />
 
-| 프로젝트 | 구현한 기능 | 주요 기술 |
-| :--- | :--- | :--- |
-| [**인증·인가 API ↗**](https://github.com/Uguls/nbc-subject#readme) | JWT로 로그인하고 사용자와 관리자의 접근 권한을 구분합니다. | `Spring Security` `JWT` |
-| [**일정 관리 API ↗**](https://github.com/Uguls/schedule-develop#readme) | 회원과 일정을 관리하고, 각 API의 요청과 응답 예시를 정리했습니다. | `Spring Boot` `REST` |
-| [**콘솔 키오스크 ↗**](https://github.com/Uguls/ch2-project-kiosk#readme) | 메뉴 항목과 주문 흐름을 별도 클래스로 나누며 객체 지향 설계를 연습했습니다. | `Java` `OOP` |
+## 🔨 Tech Stack
 
-[모든 공개 저장소 보기 →](https://github.com/Uguls?tab=repositories&amp;type=public)
+**Main**
+
+  <img alt="Java" src="https://img.shields.io/badge/Java-EB593D?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+
+**Backend**
+
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img alt="Express" src="https://img.shields.io/badge/Express-222222?style=for-the-badge&logo=express&logoColor=white" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+
+**Frontend**
+
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" />
+
+**Server & Tools**
+
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img alt="IntelliJ IDEA" src="https://img.shields.io/badge/IntelliJ_IDEA-18181B?style=for-the-badge&logo=intellijidea&logoColor=white" />
+  <img alt="WebStorm" src="https://img.shields.io/badge/WebStorm-087CFA?style=for-the-badge&logo=webstorm&logoColor=white" />
+
+</div>
