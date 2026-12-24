@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="264" viewBox="0 0 960 264">
+<defs>
+<linearGradient id="lid" x2="1" y2="1"><stop stop-color="#acffe3"/><stop offset="1" stop-color="#24afbf"/></linearGradient>
+<radialGradient id="bg" cx="78%" cy="45%" r="72%"><stop stop-color="#124153"/><stop offset="1" stop-color="#091425"/></radialGradient>
+<pattern id="grid" width="96" height="42" patternUnits="userSpaceOnUse"><path d="M0 0L96 42M0 42L96 0" stroke="#599fb5" opacity=".19"/></pattern>
+</defs>
+<rect width="960" height="264" rx="19" fill="url(#bg)"/>
+<path d="M430 0H940Q960 0 960 20V244Q960 264 940 264H430Z" fill="url(#grid)"/>
+<g fill="none" stroke="#66e6cd" stroke-width="2"><path d="M530 171l105 -46 79 34M797 178l67 29 74 -32M853 95l53 -23"/></g>
+<g fill="#81f6d6"><circle cx="530" cy="171" r="5"/><circle cx="938" cy="175" r="5"/><circle cx="906" cy="72" r="5"/></g>
+<g transform="translate(754 156)">
+<path d="M-98 0L0 42 98 0V21L0 64 -98 21Z" fill="#12384d" stroke="#63e8cf"/>
+<path d="M0 42L98 0V21L0 64Z" fill="#0d2136" stroke="#58b7c5"/>
+<path d="M-98 0L0 -42 98 0 0 42Z" fill="#186070" stroke="#affff0"/>
+<path d="M-84 16l36 15" stroke="#7cfce0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="-17" cy="45" r="3" fill="#fcde85"/><circle cx="-27" cy="41" r="3" fill="#80ffce"/>
+<path d="M25 37v10" stroke="#39809b" stroke-width="2"/><path d="M31 34.4v10" stroke="#39809b" stroke-width="2"/><path d="M37 31.8v10" stroke="#39809b" stroke-width="2"/><path d="M43 29.2v10" stroke="#39809b" stroke-width="2"/><path d="M49 26.6v10" stroke="#39809b" stroke-width="2"/><path d="M55 24v10" stroke="#39809b" stroke-width="2"/><path d="M61 21.4v10" stroke="#39809b" stroke-width="2"/><path d="M67 18.8v10" stroke="#39809b" stroke-width="2"/><path d="M73 16.2v10" stroke="#39809b" stroke-width="2"/><path d="M79 13.599999999999998v10" stroke="#39809b" stroke-width="2"/></g><g transform="translate(754 122)">
+<path d="M-98 0L0 42 98 0V21L0 64 -98 21Z" fill="#12384d" stroke="#63e8cf"/>
+<path d="M0 42L98 0V21L0 64Z" fill="#0d2136" stroke="#58b7c5"/>
+<path d="M-98 0L0 -42 98 0 0 42Z" fill="#186070" stroke="#affff0"/>
+<path d="M-84 16l36 15" stroke="#7cfce0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="-17" cy="45" r="3" fill="#fcde85"/><circle cx="-27" cy="41" r="3" fill="#80ffce"/>
+<path d="M25 37v10" stroke="#39809b" stroke-width="2"/><path d="M31 34.4v10" stroke="#39809b" stroke-width="2"/><path d="M37 31.8v10" stroke="#39809b" stroke-width="2"/><path d="M43 29.2v10" stroke="#39809b" stroke-width="2"/><path d="M49 26.6v10" stroke="#39809b" stroke-width="2"/><path d="M55 24v10" stroke="#39809b" stroke-width="2"/><path d="M61 21.4v10" stroke="#39809b" stroke-width="2"/><path d="M67 18.8v10" stroke="#39809b" stroke-width="2"/><path d="M73 16.2v10" stroke="#39809b" stroke-width="2"/><path d="M79 13.599999999999998v10" stroke="#39809b" stroke-width="2"/></g><g transform="translate(754 88)">
+<path d="M-98 0L0 42 98 0V21L0 64 -98 21Z" fill="#12384d" stroke="#63e8cf"/>
+<path d="M0 42L98 0V21L0 64Z" fill="#0d2136" stroke="#58b7c5"/>
+<path d="M-98 0L0 -42 98 0 0 42Z" fill="url(#lid)" stroke="#affff0"/>
+<path d="M-84 16l36 15" stroke="#7cfce0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="-17" cy="45" r="3" fill="#fcde85"/><circle cx="-27" cy="41" r="3" fill="#80ffce"/>
+<path d="M25 37v10" stroke="#39809b" stroke-width="2"/><path d="M31 34.4v10" stroke="#39809b" stroke-width="2"/><path d="M37 31.8v10" stroke="#39809b" stroke-width="2"/><path d="M43 29.2v10" stroke="#39809b" stroke-width="2"/><path d="M49 26.6v10" stroke="#39809b" stroke-width="2"/><path d="M55 24v10" stroke="#39809b" stroke-width="2"/><path d="M61 21.4v10" stroke="#39809b" stroke-width="2"/><path d="M67 18.8v10" stroke="#39809b" stroke-width="2"/><path d="M73 16.2v10" stroke="#39809b" stroke-width="2"/><path d="M79 13.599999999999998v10" stroke="#39809b" stroke-width="2"/></g>
+<path d="M733 78l-22 10 22 10M775 78l22 10-22 10M765 73l-22 30" stroke="#10344a" fill="none" stroke-width="5" stroke-linejoin="round"/>
+<g font-family="Consolas, monospace" fill="#76efcf"><text x="53" y="62" font-size="19" letter-spacing="3">BACKEND DEVELOPMENT</text>
+<text x="47" y="157" font-family="Arial, sans-serif" font-weight="700" font-size="96" letter-spacing="-4" fill="#f5fbff">Uguls<tspan fill="#76efcf">.</tspan></text>
+<text x="54" y="217" font-size="22" fill="#ccdeef">Java  /  Spring Boot  /  MySQL</text></g></svg>
